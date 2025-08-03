@@ -1,0 +1,16 @@
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    pin VARCHAR(20) UNIQUE,
+    class VARCHAR(50),
+    photo1 VARCHAR(255),
+    photo2 VARCHAR(255),
+    photo3 VARCHAR(255)
+);
+
+CREATE TABLE attendance (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    pin VARCHAR(20),
+    name VARCHAR(100),
+    time_marked DATETIME DEFAULT CURRENT_TIMESTAMP
+);
